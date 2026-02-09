@@ -2,10 +2,10 @@
 
 Acest depozit conține o colecție de exerciții și rezolvări PL/SQL, prezentate într-un format interactiv. Proiectul demonstrează tehnici avansate de programare în Oracle Database prin scenarii practice și reale.
 
-## 📄 Prezentare Generală
+##  Prezentare Generală
 Fișierul `PROIECT ORACLE SQL.pdf` servește drept ghid structurat pentru diverse concepte PL/SQL. Creat cu un design "dark mode" curat și estetic (realizat în Canva), prezentarea se concentrează pe claritate și lizibilitatea codului.
 
-## 🛠️ Concepte Cheie Abordate
+##  Concepte Cheie Abordate
 
 Exercițiile incluse în acest portofoliu acoperă o gamă largă de subiecte avansate PL/SQL, inclusiv:
 
@@ -16,7 +16,7 @@ Exercițiile incluse în acest portofoliu acoperă o gamă largă de subiecte av
 - **Pachete** - Gruparea logică a procedurilor, funcțiilor și tipurilor conexe.
 - **Obiecte bază de date** - Utilizarea structurilor de tabele complexe și a relațiilor dintre ele.
 
-## 🎨 Stil Vizual
+##  Stil Vizual
 
 Prezentarea dispune de un layout complet cu un **fundal negru** pentru a evidenția eficient sintaxa și structura codului. Fiecare exercițiu este prezentat cu:
 - Un enunț clar al problemei.
