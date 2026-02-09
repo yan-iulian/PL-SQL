@@ -1,6 +1,6 @@
 # Portofoliu de Exerciții Avansate PL/SQL
 
-Acest depozit conține o colecție de exerciții și rezolvări PL/SQL, prezentate într-un format de înaltă calitate. Proiectul demonstrează tehnici avansate de programare în Oracle Database prin scenarii practice și reale.
+Acest depozit conține o colecție de exerciții și rezolvări PL/SQL, prezentate într-un format interactiv. Proiectul demonstrează tehnici avansate de programare în Oracle Database prin scenarii practice și reale.
 
 ## 📄 Prezentare Generală
 Fișierul `PROIECT ORACLE SQL.pdf` servește drept ghid structurat pentru diverse concepte PL/SQL. Creat cu un design "dark mode" curat și estetic (realizat în Canva), prezentarea se concentrează pe claritate și lizibilitatea codului.
